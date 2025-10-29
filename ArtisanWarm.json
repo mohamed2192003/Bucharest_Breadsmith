@@ -1,0 +1,45 @@
+{
+  "name": "Artisan Warm",
+  "dataColors": [
+    "#8D6E63",
+    "#D4A76A",
+    "#4DB6AC",
+    "#C74E4E",
+    "#6B3E26",
+    "#F8F3E7"
+  ],
+  "background": "#F8F3E7",
+  "foreground": "#333333",
+  "tableAccent": "#D4A76A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "titleText": [
+          {
+            "color": { "solid": { "color": "#333333" } },
+            "fontSize": 13
+          }
+        ],
+        "labelText": [
+          {
+            "color": { "solid": { "color": "#333333" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "titleText": [
+          { "color": { "solid": { "color": "#6B3E26" } } }
+        ],
+        "labelText": [
+          {
+            "color": { "solid": { "color": "#333333" } },
+            "fontSize": 14
+          }
+        ]
+      }
+    }
+  }
+}
